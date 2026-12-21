@@ -1,0 +1,9 @@
+{
+  "name": "my-past-papers",
+  "version": "1.0.0",
+  "description": "Embuni - WhatsApp university past papers bot (loader)",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": { "adm-zip": "^0.5.16" }
+}

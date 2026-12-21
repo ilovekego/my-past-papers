@@ -1,0 +1,4 @@
+node_modules/
+.embuni-core/
+.embuni-keep/
+.env

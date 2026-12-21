@@ -1,0 +1,12 @@
+{
+  "name": "my-past-papers",
+  "description": "Embuni - WhatsApp university past papers bot",
+  "repository": "https://github.com/ilovekego/my-past-papers",
+  "env": {
+    "SESSION_ID": {
+      "description": "Your session ID from https://sila-md.cv - sent to your WhatsApp after pairing",
+      "required": true
+    }
+  },
+  "formation": { "web": { "quantity": 1, "size": "basic" } }
+}
